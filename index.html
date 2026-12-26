@@ -41,6 +41,13 @@ html[data-l="es"] [data-lang]:not([data-lang="es"]){display:none!important}
 .store{background:var(--accent);color:var(--on-accent);text-decoration:none}
 .soon{border:2px solid var(--accent);color:var(--accent)}
 .price{font-size:.9rem;color:var(--muted)}
+.get{display:flex;align-items:center;justify-content:center;gap:24px}
+.badge-link{display:inline-block;margin:14px 0}
+.badge{height:54px;width:auto;display:block}
+.divider{width:1px;height:64px;background:var(--line)}
+.qr{display:flex;align-items:center;gap:12px;font-size:.9rem;color:var(--muted)}
+.qr-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px;display:inline-flex}
+@media(max-width:700px){.badge{height:50px}.divider,.qr{display:none}}
 h2.sec{font-size:1.4rem;margin:56px 0 18px;text-align:center}
 .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
@@ -76,7 +83,7 @@ h1,h2,h3,.lead,.price{text-wrap:balance}
 <section class="hero"><img class="icon" src="img/icon.jpg" alt="もこしま Mokoshima" width="112" height="112">
 <h1>もこしま Mokoshima</h1>
 <p class="lead" data-lang="ja">空にうかぶ、小さなもこもこの島。1日1回ひらくと、新しい仕掛けがひとつ増えます。</p><p class="lead" data-lang="en">A fluffy little island floats in the sky. Open it once a day and one new surprise appears.</p><p class="lead" data-lang="es">Una islita esponjosa flota en el cielo. Ábrela una vez al día y aparecerá algo nuevo.</p>
-<div class="cta"><span class="soon" data-lang="ja">近日公開</span><span class="soon" data-lang="en">Coming soon</span><span class="soon" data-lang="es">Próximamente</span><span class="price" data-lang="ja">iPhone対応（iOS 26以降）／無料（1回だけの買い切り「もこしまプラス」あり）</span><span class="price" data-lang="en">For iPhone (iOS 26 or later) · Free, with an optional one-time purchase</span><span class="price" data-lang="es">Para iPhone (iOS 26 o posterior) · Gratis, con una compra única opcional</span></div></section>
+<div class="cta"><div class="get"><a class="badge-link" href="https://apps.apple.com/app/id6852090165" target="_blank" rel="noopener"><img class="badge" data-lang="ja" src="img/appstore-badge-ja.svg" alt="App Storeからダウンロード"><img class="badge" data-lang="en" src="img/appstore-badge-en.svg" alt="Download on the App Store"><img class="badge" data-lang="es" src="img/appstore-badge-es.svg" alt="Descárgalo en el App Store"></a><span class="divider" aria-hidden="true"></span><div class="qr"><span class="qr-card"><img src="img/qr-code.png" alt="QR code: Mokoshima on the App Store" width="96" height="96"></span><span data-lang="ja">iPhoneで読み取る</span><span data-lang="en">Scan with iPhone</span><span data-lang="es">Escanea con tu iPhone</span></div></div><span class="price" data-lang="ja">iPhone対応（iOS 26以降）／無料（1回だけの買い切り「もこしまプラス」あり）</span><span class="price" data-lang="en">For iPhone (iOS 26 or later) · Free, with an optional one-time purchase</span><span class="price" data-lang="es">Para iPhone (iOS 26 o posterior) · Gratis, con una compra única opcional</span></div></section>
 <h2 class="sec"><span data-lang="ja">特長</span><span data-lang="en">Features</span><span data-lang="es">Características</span></h2>
 <div class="features">
 <div class="card"><h3 data-lang="ja">100日かけて育つ雲</h3><h3 data-lang="en">A cloud that grows for 100 days</h3><h3 data-lang="es">Una nube que crece 100 días</h3><p data-lang="ja">灯り、小さな家、水車、滝。ひらいた日だけ、1日ぶん育ちます。休んでも、枯れたり減ったりしません。</p><p data-lang="en">A lantern, a tiny house, a waterfall. It grows one day each time you open it on a new day. Miss a day and nothing withers.</p><p data-lang="es">Un farol, una casita, una cascada. Crece un día cada vez que la abres en un día nuevo. Si faltas un día, nada se marchita.</p></div>
@@ -105,7 +112,7 @@ h1,h2,h3,.lead,.price{text-wrap:balance}
 <a href="privacy.html"><span data-lang="ja">プライバシーポリシー</span><span data-lang="en">Privacy Policy</span><span data-lang="es">Política de privacidad</span></a><a href="./#support"><span data-lang="ja">サポート</span><span data-lang="en">Support</span><span data-lang="es">Soporte</span></a>
 
 <p>© 2026 Furaijin</p>
-<p>Apple, iPhone, iCloud and Apple Watch are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+<p>Apple, iPhone, iCloud and Apple Watch are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
 </footer>
 <script>(function(){
   var ok=["ja", "en", "es"], key="mokoshima_lang", def="en";
