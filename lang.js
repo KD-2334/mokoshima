@@ -12,7 +12,7 @@
   document.documentElement.setAttribute("data-l",l);
   document.addEventListener("DOMContentLoaded",function(){
     document.querySelectorAll(".langs button").forEach(function(b){b.addEventListener("click",function(){set(b.dataset.set,true)})});
-    set(l,false);
+    set(l,l===q);  /* ?lang= で開いたら、ほかのページへ移っても同じ言葉にする */
     var v=document.querySelector("video");if(!v)return;
     /* 読み込み中の印が絵に重ならないよう、操作ボタンは触ったときだけ出す */
     var calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
